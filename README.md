@@ -35,4 +35,4 @@ Weights and training code are not in this repository yet.
 
 ## Limits
 
-Draft, for co-founder review before any publication.
+Draft model card. The model weights are not published.
